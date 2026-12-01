@@ -1,10 +1,8 @@
 # Zeltro — downloads
 
-Installers for **Zeltro**, the desktop app for building and running projects with AI. This repository holds release builds only; the app is closed source. More at **[zeltro.ai](https://zeltro.ai)**.
+Release packages for **Zeltro**, the desktop app: a home for all your projects on your Linux box or server, each in its own container with an AI set up to build in it. Zeltro is open source (MIT); the source is at **[CaneBayComputers/zeltro-gui](https://github.com/CaneBayComputers/zeltro-gui)**. More at **[zeltro.ai](https://zeltro.ai)**.
 
 ## Install
-
-**Windows 10 (2004+) / 11:** download **[Zeltro-Setup.exe](https://github.com/CaneBayComputers/zeltro-releases/releases/latest/download/Zeltro-Setup.exe)** and run it. It installs for your account only, with no administrator rights. The installer isn't code-signed yet, so the first time Windows shows *"Windows protected your PC"*: click **More info**, then **Run anyway**.
 
 **Linux** (Ubuntu/Debian, Fedora/RHEL, Arch; x86_64):
 
@@ -22,22 +20,14 @@ The repositories, if you'd rather set one up yourself (key fingerprint `1DEA 316
 | dnf | [`packages.zeltro.ai/rpm/zeltro.repo`](https://packages.zeltro.ai/rpm/zeltro.repo) into `/etc/yum.repos.d/` |
 | pacman | `[zeltro]` · `SigLevel = Required DatabaseRequired` · `Server = https://packages.zeltro.ai/arch/$arch` |
 
-**macOS** (Apple Silicon and Intel):
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/CaneBayComputers/zeltro-releases/main/install-mac.sh | bash
-```
-
-This installs Zeltro CLI if it's missing (with Homebrew and Docker Desktop), then the app from the [Zeltro Homebrew tap](https://github.com/CaneBayComputers/homebrew-zeltro): `brew install --cask canebaycomputers/zeltro/zeltro`. Update with **Updates** in the app, or `brew upgrade --cask zeltro`.
-
 Installed copies can also update themselves: **Updates**, in the app's footer.
+
+Zeltro runs on Linux only. Mac and Windows builds are no longer made.
 
 ## License
 
-Free for personal use. Commercial use needs a **Lifetime Commercial License**, paid once, per business: see [zeltro.ai/commercial](https://zeltro.ai/commercial).
-
-Use is governed by the [End User License Agreement](https://zeltro.ai/terms). The app sends usage counts and scrubbed error reports, and our servers record the IP address they come from; see the [privacy policy](https://zeltro.ai/privacy).
+[MIT](https://github.com/CaneBayComputers/zeltro-gui/blob/master/LICENSE). Zeltro has no accounts and sends no usage statistics or error reports.
 
 ## Support
 
-canebaycomputers@gmail.com · Cane Bay Computers & Mobile
+[GitHub issues](https://github.com/CaneBayComputers/zeltro-gui/issues) · Cane Bay Computers & Mobile
